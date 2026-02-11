@@ -1,0 +1,18 @@
+# configs/items.yaml
+items:
+  考勤:
+    default_score: 0.0
+    note_options: ["正常", "迟到", "缺勤", "早退"]
+  作业:
+    default_score: 0.0
+    note_options: ["按时提交", "补交", "未交"]
+  课堂表现:
+    default_score: 0.0
+    note_options: ["主动回答", "参与讨论", "消极"]
+  期中测试:
+    default_score: 0.0
+    note_options: ["合格", "不合格"]
+
+course_name: Control Engineering Python Lab
+semester: 2026 Spring
+scoring_strategy: sum # 可选 'sum' 或 'weighted'

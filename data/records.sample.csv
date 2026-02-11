@@ -1,0 +1,5 @@
+# This file is for illustrative purposes only.
+# In an event-driven system, records are generated via CLI commands and stored in the database.
+# Do not directly edit this file for data entry.
+#
+# record_id,student_id,item,score,timestamp,note,operator,action,parent_id,version
